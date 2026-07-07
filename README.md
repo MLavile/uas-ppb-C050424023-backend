@@ -36,7 +36,7 @@ php artisan key:generate
 ### 4. Konfigurasi Database
 Edit file `.env`, sesuaikan:
 ```env
-DB_DATABASE=seminar_kampus
+DB_DATABASE=db-uas-ppb-c050424023
 DB_USERNAME=root
 DB_PASSWORD=
 ```
